@@ -35,5 +35,4 @@ StarterPlayer
 ---
 
 ## Links
-- **Playable Roblox Test Place:** *(Add your Roblox game link here)*
-- **Video Showcase:** *(Add your unlisted YouTube link here)*
+- **Playable Roblox Test Place:** https://www.roblox.com/games/140718910753517
